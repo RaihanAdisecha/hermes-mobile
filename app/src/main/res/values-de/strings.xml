@@ -420,6 +420,7 @@
     <string name="theme_preset_amoled">AMOLED-Schwarz (nur Dunkel)</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">Garnet</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
 
     <!-- Language -->
     <string name="settings_item_language">Sprache</string>

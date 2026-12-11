@@ -15,12 +15,7 @@ enum class ChatBubbleStyle { SOLID, SOFT, NEUTRAL }
 internal val LocalChatBubbleStyle = staticCompositionLocalOf { ChatBubbleStyle.SOLID }
 
 internal val UserMessageBubbleShape =
-    RoundedCornerShape(
-        topStart = 16.dp,
-        topEnd = 16.dp,
-        bottomStart = 16.dp,
-        bottomEnd = 4.dp,
-    )
+    RoundedCornerShape(20.dp)
 
 internal data class UserBubbleColors(
     val container: Color,
@@ -36,7 +31,7 @@ internal fun userBubbleColors(
         when (style) {
             ChatBubbleStyle.SOLID -> scheme.primary
             ChatBubbleStyle.SOFT -> scheme.primary.copy(alpha = 0.20f).compositeOver(scheme.surface)
-            ChatBubbleStyle.NEUTRAL -> scheme.surfaceContainerHighest
+            ChatBubbleStyle.NEUTRAL -> scheme.surfaceContainerHigh
         }
     val preferred = if (style == ChatBubbleStyle.SOLID) scheme.onPrimary else scheme.onSurface
     val content =

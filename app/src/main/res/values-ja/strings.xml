@@ -397,6 +397,7 @@
     <string name="theme_preset_amoled">AMOLED向け黒（ダークモードのみ）</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">ガーネット</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <!-- Language -->
     <string name="settings_item_language">言語</string>
     <string name="language_system">システムの言語</string>

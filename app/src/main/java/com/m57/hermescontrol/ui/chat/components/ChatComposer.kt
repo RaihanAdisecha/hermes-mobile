@@ -242,7 +242,7 @@ fun ChatInputBar(
                     Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 12.dp, vertical = 8.dp),
-                shape = MaterialTheme.shapes.large,
+                shape = RoundedCornerShape(28.dp),
                 color = palette.card,
                 border = BorderStroke(width = 1.dp, color = palette.cardBorder),
             ) {

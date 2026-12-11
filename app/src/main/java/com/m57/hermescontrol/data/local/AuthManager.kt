@@ -86,7 +86,7 @@ object AuthManager {
     private val _useDynamicColorsFlow = MutableStateFlow<Boolean>(false)
     val useDynamicColorsFlow: StateFlow<Boolean> = _useDynamicColorsFlow.asStateFlow()
 
-    private val _themePresetFlow = MutableStateFlow<ThemePreset>(ThemePreset.DEFAULT)
+    private val _themePresetFlow = MutableStateFlow<ThemePreset>(ThemePreset.CHATGPT)
     val themePresetFlow: StateFlow<ThemePreset> = _themePresetFlow.asStateFlow()
 
     private val _customThemeFlow = MutableStateFlow(CustomThemeOptions())

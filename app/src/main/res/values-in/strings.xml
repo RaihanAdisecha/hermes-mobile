@@ -468,6 +468,7 @@
     <string name="theme_preset_amoled">AMOLED Hitam (Hanya Gelap)</string>
     <string name="theme_preset_nord">Utara</string>
     <string name="theme_preset_garnet">Garnet</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="settings_item_language">Bahasa</string>
     <string name="language_system">Sistem</string>
     <string name="language_english">English</string>
@@ -2296,4 +2297,17 @@
     <string name="approval_deny_reason_label">Alasan  (opsional)</string>
     <string name="approval_deny_confirm">Tolak</string>
     <string name="chat_reply_continuing">Melanjutkan…</string>
+    <string name="drawer_new_chat">Chat baru</string>
+    <string name="drawer_history">Riwayat</string>
+    <string name="drawer_group_today">Hari ini</string>
+    <string name="drawer_group_yesterday">Kemarin</string>
+    <string name="drawer_group_week">7 hari terakhir</string>
+    <string name="drawer_group_older">Lebih lama</string>
+    <string name="drawer_untitled_chat">Chat tanpa judul</string>
+    <string name="drawer_more">Lainnya</string>
+    <string name="home_greeting">Ada yang bisa kubantu?</string>
+    <string name="home_suggestion_summarize">Rangkum berita hari ini</string>
+    <string name="home_suggestion_plan">Susun rencana hariku</string>
+    <string name="home_suggestion_write">Bantu tulis pesan</string>
+    <string name="home_suggestion_explain">Jelaskan sesuatu dengan sederhana</string>
 </resources>

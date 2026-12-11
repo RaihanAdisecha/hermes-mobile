@@ -116,6 +116,7 @@ import com.m57.hermescontrol.ui.chat.components.ChatAppUpdateSection
 import com.m57.hermescontrol.ui.chat.components.ChatConnectionBanner
 import com.m57.hermescontrol.ui.chat.components.ChatFooterRow
 import com.m57.hermescontrol.ui.chat.components.ChatHistoryWindowBanner
+import com.m57.hermescontrol.ui.chat.components.ChatHomeEmptyState
 import com.m57.hermescontrol.ui.chat.components.ChatInputBar
 import com.m57.hermescontrol.ui.chat.components.ChatLifecycleEffects
 import com.m57.hermescontrol.ui.chat.components.ChatLoadingOverlay
@@ -1082,6 +1083,13 @@ fun ChatScreen(
                     ChatResumeErrorOverlay(
                         errorMessage = state.resumeError,
                         onRetry = viewModel::retryResumeSession,
+                    )
+                }
+
+                if (!state.hasConversation && !timelineState.isHistorical && !state.isLoading) {
+                    ChatHomeEmptyState(
+                        onSuggestion = { inputState.replaceComposerDraft(it) },
+                        modifier = Modifier.align(Alignment.Center),
                     )
                 }
 

@@ -381,6 +381,7 @@
     <string name="theme_preset_amoled">AMOLED Negro (solo oscuro)</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">Granate</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
 
     <!-- Language -->
     <string name="settings_item_language">Idioma</string>

@@ -19,7 +19,7 @@ data class ServerStoreState(
     val lastOpenedSessionIds: Map<String, String> = emptyMap(),
     val themePreference: ThemePreference = ThemePreference.SYSTEM,
     val useDynamicColors: Boolean = false,
-    val themePreset: ThemePreset = ThemePreset.DEFAULT,
+    val themePreset: ThemePreset = ThemePreset.CHATGPT,
     val connectionProfiles: List<ConnectionProfile> = emptyList(),
     val selectedProfileId: String? = null,
     val pinnedModels: List<PinnedModel> = emptyList(),
@@ -72,7 +72,7 @@ data class ServerStoreState(
     // App version whose post-update "What's new" dialog was already handled.
     val lastSeenVersion: String? = null,
     val customAccentRgb: Int? = null,
-    val chatBubbleStyle: ChatBubbleStyle = ChatBubbleStyle.SOLID,
+    val chatBubbleStyle: ChatBubbleStyle = ChatBubbleStyle.NEUTRAL,
     val customBackgroundRgb: Int? = null,
 ) {
     val customTheme: CustomThemeOptions

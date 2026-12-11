@@ -1712,6 +1712,7 @@
     <string name="settings_notify_session_completions_title">会话完成时通知</string>
     <string name="settings_notify_session_completions_desc">当应用处于后台且任何 Hermes 会话完成时发出提醒。这会保持 Hermes 在后台连接（持续通知、额外耗电），以便在会话完成时提醒你。</string>
     <string name="theme_preset_garnet">石榴红</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="plugins_settings_loading">正在加载插件设置…</string>
     <string name="plugins_settings_save">保存设置</string>
     <string name="plugins_diagnostics_heading">诊断</string>

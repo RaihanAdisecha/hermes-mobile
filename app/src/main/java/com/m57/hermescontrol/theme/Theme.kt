@@ -22,7 +22,7 @@ import kotlinx.serialization.Serializable
 enum class ThemePreference { SYSTEM, LIGHT, DARK }
 
 @Serializable
-enum class ThemePreset { DEFAULT, MONOCHROME, GRUVBOX, CATPPUCCIN, AMOLED, NORD, GARNET }
+enum class ThemePreset { DEFAULT, MONOCHROME, GRUVBOX, CATPPUCCIN, AMOLED, NORD, GARNET, CHATGPT }
 
 data class CustomThemeOptions(
     val accentRgb: Int? = null,
@@ -75,7 +75,7 @@ internal fun resolveDynamicColorScheme(
 fun HermesControlTheme(
     themePreference: ThemePreference = LocalThemePreference.current,
     useDynamicColors: Boolean = false,
-    themePreset: ThemePreset = ThemePreset.DEFAULT,
+    themePreset: ThemePreset = ThemePreset.CHATGPT,
     chatFontScale: Float = LocalChatFontScale.current,
     customTheme: CustomThemeOptions = CustomThemeOptions(),
     content: @Composable () -> Unit,

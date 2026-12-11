@@ -37,7 +37,7 @@ data class SettingsUiState(
     val restoreLastSession: Boolean = false,
     val themePreference: ThemePreference = ThemePreference.SYSTEM,
     val useDynamicColors: Boolean = false,
-    val themePreset: ThemePreset = ThemePreset.DEFAULT,
+    val themePreset: ThemePreset = ThemePreset.CHATGPT,
     val isTesting: Boolean = false,
     val testResult: String? = null,
     val isSaved: Boolean = false,

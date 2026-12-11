@@ -472,6 +472,7 @@
     <string name="theme_preset_amoled">AMOLED preto (somente escuro)</string>
     <string name="theme_preset_nord">Norte</string>
     <string name="theme_preset_garnet">Granada</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="settings_item_language">Idioma</string>
     <string name="language_system">Sistema</string>
     <string name="language_english">English</string>

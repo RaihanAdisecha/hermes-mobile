@@ -470,6 +470,7 @@
     <string name="theme_preset_amoled">AMOLED juoda (tik tamsi)</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">Granatas</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="settings_item_language">Kalba</string>
     <string name="language_system">Sistema</string>
     <string name="language_english">Anglų</string>

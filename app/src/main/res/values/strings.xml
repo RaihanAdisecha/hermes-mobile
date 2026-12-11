@@ -517,6 +517,7 @@
     <string name="theme_preset_amoled">AMOLED Black (Dark only)</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">Garnet</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
 
     <!-- Language -->
     <string name="settings_item_language">Language</string>
@@ -2814,4 +2815,17 @@
     <string name="settings_custom_accent_teal">Teal</string>
     <string name="settings_custom_accent_amber">Amber</string>
     <string name="settings_custom_accent_rose">Rose</string>
+    <string name="drawer_new_chat">New chat</string>
+    <string name="drawer_history">History</string>
+    <string name="drawer_group_today">Today</string>
+    <string name="drawer_group_yesterday">Yesterday</string>
+    <string name="drawer_group_week">Previous 7 days</string>
+    <string name="drawer_group_older">Older</string>
+    <string name="drawer_untitled_chat">Untitled chat</string>
+    <string name="drawer_more">More</string>
+    <string name="home_greeting">What can I help with?</string>
+    <string name="home_suggestion_summarize">Summarize today\'s news</string>
+    <string name="home_suggestion_plan">Plan my day</string>
+    <string name="home_suggestion_write">Help me write a message</string>
+    <string name="home_suggestion_explain">Explain something simply</string>
 </resources>

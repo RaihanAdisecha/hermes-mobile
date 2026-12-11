@@ -1368,6 +1368,7 @@
     <string name="settings_summary_theme_dark">다크</string>
     <string name="theme_preset_nord">Nord</string>
     <string name="theme_preset_garnet">가넷</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="settings_desc_theme_preset_dynamic">Material You가 앱 색상을 제공하는 동안 상태 색상으로 사용됩니다.</string>
     <string name="connect_server_url_label">서버 URL</string>
     <string name="connect_placeholder_server_url">https://host:9119/ 또는 http://127.0.0.1:9119/</string>

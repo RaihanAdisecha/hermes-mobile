@@ -40,6 +40,7 @@ import androidx.compose.material3.NavigationDrawerItemDefaults
 import androidx.compose.material3.PermanentDrawerSheet
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -81,6 +82,7 @@ import com.m57.hermescontrol.profilelock.ProfileLockEnforcer
 import com.m57.hermescontrol.shortcuts.LauncherShortcutNavigationEffect
 import com.m57.hermescontrol.theme.LocalHermesStatusColors
 import com.m57.hermescontrol.ui.common.DisableDrawerGestures
+import com.m57.hermescontrol.ui.common.DrawerChatHistory
 import com.m57.hermescontrol.ui.common.DrawerGestureController
 import com.m57.hermescontrol.ui.common.ExpandedSidebarBreakpoint
 import com.m57.hermescontrol.ui.common.LocalDrawerGestureController
@@ -515,6 +517,7 @@ private fun NavigationDrawerBody(
     val agentName by AgentDisplayName.current.collectAsState()
     val dataScope by AuthManager.dataScopeFlow.collectAsState()
     var editAgentName by remember { mutableStateOf(false) }
+    var showMoreMenu by remember { mutableStateOf(false) }
     if (editAgentName) {
         AgentNameDialog(
             connectionProfileId = dataScope?.connectionProfileId,
@@ -558,6 +561,18 @@ private fun NavigationDrawerBody(
     )
     HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 
+    if (hasToken) {
+        DrawerChatHistory(onItemClick = onItemClick)
+        Spacer(modifier = Modifier.height(8.dp))
+        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+        TextButton(
+            onClick = { showMoreMenu = !showMoreMenu },
+            modifier = Modifier.padding(horizontal = 8.dp),
+        ) {
+            Text(stringResource(R.string.drawer_more))
+        }
+    }
+
     // #1643: a profile lock keeps only its allowed destinations; drop now-empty section headers too.
     val lockState by ProfileLock.state.collectAsState()
     val inboxBadgeState by CronInboxBadgeStore.state.collectAsState()
@@ -567,7 +582,7 @@ private fun NavigationDrawerBody(
             ScreenRegistry.ALL_SCREENS.filter {
                 it.drawerSection == section && hasToken && (!lockState.locked || ProfileLock.allows(it.key))
             }
-        if (entries.isEmpty()) continue
+        if (entries.isEmpty() || (hasToken && !showMoreMenu)) continue
         Text(
             text = stringResource(section.titleRes).uppercase(),
             modifier =

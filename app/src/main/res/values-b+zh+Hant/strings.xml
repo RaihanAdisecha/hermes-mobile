@@ -468,6 +468,7 @@
     <string name="theme_preset_amoled">AMOLED 黑色（僅限深色）</string>
     <string name="theme_preset_nord">北</string>
     <string name="theme_preset_garnet">石榴石</string>
+    <string name="theme_preset_chatgpt">ChatGPT</string>
     <string name="settings_item_language">語言</string>
     <string name="language_system">系統</string>
     <string name="language_english">英文</string>

@@ -45,7 +45,7 @@ private fun contrastRatio(
 }
 
 internal fun composerPalette(scheme: ColorScheme): ComposerPalette {
-    val card = scheme.surfaceContainer
+    val card = scheme.surfaceContainerHigh
     val tint = scheme.onSurface.copy(alpha = CONTROL_TINT_ALPHA)
     // Pastel primaries (Nord light) vanish on the card; keep the neutral fill there.
     val tinted = contrastRatio(scheme.primary, card) >= ACTION_MIN_CONTRAST
