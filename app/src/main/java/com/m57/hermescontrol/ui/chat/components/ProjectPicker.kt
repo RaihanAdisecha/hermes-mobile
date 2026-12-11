@@ -80,6 +80,7 @@ fun ProjectPickerChip(
                 // #2030: the footer caps this chip's width; stay on one ellipsized
                 // line instead of wrapping per character in the leftover sliver.
                 maxLines = 1,
+                softWrap = false,
                 overflow = TextOverflow.Ellipsis,
             )
         },
@@ -200,6 +201,7 @@ fun ProjectBadge(
             // #2030: single-line ellipsized badge, never one character per line
             // when the footer row leaves it a narrow share.
             maxLines = 1,
+            softWrap = false,
             overflow = TextOverflow.Ellipsis,
         )
     }
